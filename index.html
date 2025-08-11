@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skience - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Skience</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Background animation container -->
+  <div id="backgroundAnimation"></div>
+
+  <div class="app">
+    <h1>Skience</h1>
+    <h2 class="tagline">Science in the Sky, Weather at Your Fingertips</h2>
+    <p class="intro">
+      Skience brings you accurate, real-time weather updates for cities around the world.
+      Discover forecasts powered by science, designed for clarity and ease.
+    </p>
+    <div class="search-bar">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="weatherDisplay"></div>
+    <div id="forecastDisplay"></div>
+
+    <!-- 5-day forecast container -->
+    <div id="fiveDayForecast"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
